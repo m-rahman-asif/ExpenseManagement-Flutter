@@ -1,16 +1,19 @@
-# third_project
+# 💰 Expense Management App
 
-A new Flutter project.
+A simple and efficient expense management app built with Flutter to help users track their daily spending and manage budgets. The app allows adding, viewing, and deleting expenses with categorized records and real-time chart visualization for better financial insights.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+ Add Expenses: Record expenses with title, amount, date, and category.
 
-A few resources to get you started if this is your first Flutter project:
+ Expense List: View all expenses in an organized and scrollable list.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+ Delete Entries: Remove unwanted expense records with a simple swipe.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+ Modern UI: Clean and responsive interface with Material 3 design.
+
+## Tech Stack
+
+Framework: Flutter
+
+Language: Dart
